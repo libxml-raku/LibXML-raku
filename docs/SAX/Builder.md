@@ -23,7 +23,7 @@ It may be used in conjunction with [LibXML::SAX::Handler::SAX2](https://libxml-r
 Example
 -------
 
-The following example builds a modified DOM tree with all tags and attributes converted to uppercase.
+The following example builds a modified DOM tree with all tags and text content converted to uppercase.
 
     use LibXML::Document;
     use LibXML::SAX::Builder;

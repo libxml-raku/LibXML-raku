@@ -256,7 +256,7 @@ It may be used in conjunction with L<LibXML::SAX::Handler::SAX2> base-class.
 =head2 Example
 
 The following example builds a modified DOM tree with all tags
-and attributes converted to uppercase.
+and text content converted to uppercase.
 
     use LibXML::Document;
     use LibXML::SAX::Builder;
