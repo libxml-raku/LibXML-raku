@@ -1070,7 +1070,7 @@ class xmlElem is xmlNode is export does LibXML::Raw::DOM::Element {
 
     # The content field may hold the index of the element in the
     # document, if doc.IndexElements has been run
-    method content(--> int32) is native($BIND-XML2) is symbol('xml6_node_get_elem_index') {*}
+    method content(--> ssize_t) is native($BIND-XML2) is symbol('xml6_node_get_elem_index') {*}
     method ValidElements(xmlElem, CArray[Str], int32 $max --> int32)  is native($XML2) is symbol('xmlValidGetValidElements') {*}
 
     our sub New(xmlNs, Str $name --> xmlElem) is native($XML2) is symbol('xmlNewNode') {*}

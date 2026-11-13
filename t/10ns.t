@@ -174,18 +174,18 @@ subtest 'Namespace Declarations', {
     $doc.setDocumentElement( $root );
 
     subtest 'get namespace', {
-        is  $root.getAttribute('xmlns:xxx'), 'http://example.com';
+        is $root.getAttribute('xmlns:xxx'), 'http://example.com';
         is $root.getAttributeNS($xmlns,'xmlns'), 'http://example.com';
-        is  $root.getAttribute('xmlns:yyy'), 'http://yonder.com';
-        is  $root.lookupNamespacePrefix('http://yonder.com'), 'yyy';
-        is  $root.lookupNamespaceURI('yyy'), 'http://yonder.com';
+        is $root.getAttribute('xmlns:yyy'), 'http://yonder.com';
+        is $root.lookupNamespacePrefix('http://yonder.com'), 'yyy';
+        is $root.lookupNamespaceURI('yyy'), 'http://yonder.com';
     }
 
     subtest 'changing namespace', {
         ok $root.setAttribute('xmlns:yyy', 'http://newyonder.com');
-        is  $root.getAttribute('xmlns:yyy'), 'http://newyonder.com';
-        is  $root.lookupNamespacePrefix('http://newyonder.com'), 'yyy';
-        is  $root.lookupNamespaceURI('yyy'), 'http://newyonder.com';
+        is $root.getAttribute('xmlns:yyy'), 'http://newyonder.com';
+        is $root.lookupNamespacePrefix('http://newyonder.com'), 'yyy';
+        is $root.lookupNamespaceURI('yyy'), 'http://newyonder.com';
     }
 
     subtest 'changing default namespace', {
@@ -203,8 +203,8 @@ subtest 'Namespace Declarations', {
 
     subtest 'changing namespace declaration URI and prefix', {
         ok $root.setNamespaceDeclURI('yyy', 'http://changed.com');
-        is  $root.getAttribute('xmlns:yyy'), 'http://changed.com';
-        is  $root.lookupNamespaceURI('yyy'), 'http://changed.com';
+        is $root.getAttribute('xmlns:yyy'), 'http://changed.com';
+        is $root.lookupNamespaceURI('yyy'), 'http://changed.com';
         dies-ok { $root.setNamespaceDeclPrefix('yyy','xxx'); }, 'prefix occupied';
         dies-ok { $root.setNamespaceDeclPrefix('yyy',''); };
         ok $root.setNamespaceDeclPrefix('yyy', 'zzz');

@@ -23,6 +23,6 @@ DLLEXPORT int xml6_node_is_htmlish(xmlNodePtr);
 DLLEXPORT xmlChar* xml6_node_to_buf(xmlNodePtr, int, size_t*, char*);
 DLLEXPORT xmlChar* xml6_node_to_str_C14N(xmlNodePtr, int, xmlC14NMode, xmlChar**, xmlNodeSetPtr);
 DLLEXPORT int xml6_node_get_size(int);
-DLLEXPORT int xml6_node_get_elem_index(xmlNodePtr);
+DLLEXPORT ssize_t xml6_node_get_elem_index(xmlNodePtr);
 
 #endif /* __XML6_NODE_H */

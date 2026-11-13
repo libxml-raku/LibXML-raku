@@ -318,8 +318,6 @@ be identified by supplied callbacks and deleted from the callback stack. Note th
 from the stack.
 =end pod
 
-
-
 method append(LibXML::InputCallback $icb) {
     self!active-check;
     @!callbacks.append: $icb.callbacks;
